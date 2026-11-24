@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Raw data (too large for GitHub, download again from PEGELONLINE)
+data/raw/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Downloaded ZIP files
+*.zip
