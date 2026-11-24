@@ -1,0 +1,13 @@
+# Anmerkung: Die Zeitstempel werden im ISO-8601-Format mit Zeitzonenoffset entsprechend der jeweils gültigen gesetzlichen Zeit (MEZ/MESZ) formatiert. Weitere Informationen zum Standard finden Sie unter https://de.wikipedia.org/wiki/ISO_8601.
+station_name=WESEL
+station_uuid=f33c3cc9-dc4b-4b77-baa9-5a5f10704398
+station_number=2770040
+station_water=RHEIN
+station_authority=WSA RHEIN
+station_agency=STANDORT DUISBURG
+timeseries_name=Q
+timeseries_unit=m³/s
+timeseries_equidistance=15
+start=2000-01-01T01:00:00+01:00
+end=2026-11-24T07:45:00+01:00
+quality=unchecked
